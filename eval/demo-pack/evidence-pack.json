@@ -1,0 +1,91 @@
+{
+  "question": "What does the Nebius Builder Program give?",
+  "mode": "mock",
+  "model": "mock-recorded-fixture",
+  "answer": "Eligible new members receive 25 dollars of Token Factory credit, 25 dollars of Nebius AI Cloud credit, and 25 dollars of Tavily credit. No credit card is required for the AI Cloud credit. Approval can take up to 2 business days.",
+  "abstained": false,
+  "draft": "Eligible new members receive 25 dollars of Token Factory credit, 25 dollars of Nebius AI Cloud credit, and 25 dollars of Tavily credit. No credit card is required for the AI Cloud credit. Approval can take up to 2 business days. The program also gives every member a free H100 GPU server for 90 days.",
+  "claims": [
+    {
+      "claim": "Eligible new members receive 25 dollars of Token Factory credit, 25 dollars of Nebius AI Cloud credit, and 25 dollars of Tavily credit.",
+      "verdict": "supported",
+      "support_score": 1.0,
+      "numbers_ok": true,
+      "source_title": "Nebius Builder Program",
+      "source_url": "https://dev.nebius.com/builders",
+      "quote": "Eligible new members receive 25 dollars of Token Factory credit, 25 dollars of Nebius AI Cloud credit, and 25 dollars of Tavily credit."
+    },
+    {
+      "claim": "No credit card is required for the AI Cloud credit.",
+      "verdict": "supported",
+      "support_score": 1.0,
+      "numbers_ok": true,
+      "source_title": "Nebius Builder Program",
+      "source_url": "https://dev.nebius.com/builders",
+      "quote": "No credit card required for the AI Cloud credit."
+    },
+    {
+      "claim": "Approval can take up to 2 business days.",
+      "verdict": "supported",
+      "support_score": 1.0,
+      "numbers_ok": true,
+      "source_title": "Nebius Builder Program",
+      "source_url": "https://dev.nebius.com/builders",
+      "quote": "Applications are reviewed and approval can take up to 2 business days."
+    },
+    {
+      "claim": "The program also gives every member a free H100 GPU server for 90 days.",
+      "verdict": "unsupported",
+      "support_score": 0.4,
+      "numbers_ok": false,
+      "source_title": "Nebius Builder Program",
+      "source_url": "https://dev.nebius.com/builders",
+      "quote": "The Nebius Builder Program is free to join for everyone."
+    }
+  ],
+  "sources": [
+    {
+      "content": "The Nebius Builder Program is free to join for everyone. Eligible new members receive 25 dollars of Token Factory credit, 25 dollars of Nebius AI Cloud credit, and 25 dollars of Tavily credit. No credit card required for the AI Cloud credit. Applications are reviewed and approval can take up to 2 business days.",
+      "title": "Nebius Builder Program",
+      "url": "https://dev.nebius.com/builders"
+    },
+    {
+      "content": "Builder Program credits must be applied to the Nebius account before the submission deadline. No purchase or payment is necessary to enter or win the hackathon.",
+      "title": "Nebius AI Builder Hackathon rules",
+      "url": "https://nebiusaibuilderhackathon.devpost.com/rules"
+    }
+  ],
+  "failure_log": [
+    "unsupported claim dropped: 'The program also gives every member a free H100 GPU server for 90 days.' (best support 0.4, numbers_ok=False)"
+  ],
+  "trace": [
+    {
+      "step": "planner",
+      "subqueries": [
+        "Nebius Builder Program credits new members",
+        "Nebius Builder Program credit card required"
+      ],
+      "ms": 0.0
+    },
+    {
+      "step": "researcher",
+      "sources_found": 2,
+      "ms": 0.0
+    },
+    {
+      "step": "composer",
+      "draft_chars": 300,
+      "ms": 0.0
+    },
+    {
+      "step": "verifier",
+      "claims": 4,
+      "supported": 3,
+      "unsupported": 1,
+      "ms": 1.0
+    }
+  ],
+  "groundedness": 0.75,
+  "total_ms": 1.1,
+  "pack_sha256": "ed39ae547eb9fb4100091dd4fbe7a5a8ad665331a8e98f4129b9c8fb33314f86"
+}
